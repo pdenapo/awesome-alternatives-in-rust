@@ -46,6 +46,14 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [pgrust](https://github.com/malisper/pgrust) - Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
 
+#### [Sqlite](https://www.sqlite.org/)
+
+* [turso](https://github.com/tursodatabase/turso) - A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental).
+
+#### Others
+
+* [decentdb](https://github.com/sphildreth/decentdb) an embedded relational database engine built with Rust, focused on durable ACID writes, fast reads, and predictable correctness.
+
 ### Games
 
 #### [Stockfish](https://github.com/official-stockfish/Stockfish/)
